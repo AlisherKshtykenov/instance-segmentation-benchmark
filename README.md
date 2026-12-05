@@ -2,7 +2,7 @@
 
 # Instance Segmentation Benchmark
 
-**Mask R-CNN v2 vs YOLO26-seg on COCO val2017: mask/box AP with pycocotools, FPS on GPU (Apple MPS) and CPU, and a speed vs accuracy map across input sizes.**
+**Mask R-CNN v2 vs YOLO26-seg on COCO val2017. The benchmark measures mask/box AP with pycocotools and FPS on GPU (Apple MPS) and CPU, and maps speed vs accuracy across input sizes.**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
@@ -82,7 +82,7 @@ To redo the timing, delete `results/tables/speed_raw.csv`. To redo AP, delete `r
 
 ## Limitations
 
-- To keep the run short, AP is computed on 150 images (1,054 objects) of the 500-image subset, and FPS on 60 (GPU) / 20 (CPU) images. Absolute AP is therefore a few points above the docs, though the ranking is stable. Set `N_AP = 500` and `N_SPEED = 200` for the full protocol (≈1 h).
+- To keep the run short, AP uses 150 images (1,054 objects) of the 500-image subset. FPS uses 60 (GPU) / 20 (CPU) images. As a result, absolute AP is a few points above the docs, but the ranking is stable. Set `N_AP = 500` and `N_SPEED = 200` for the full protocol (≈1 h).
 - There is no CUDA here. "GPU" means Apple MPS, so absolute FPS is not comparable to CUDA / TensorRT numbers.
 
 ## License
